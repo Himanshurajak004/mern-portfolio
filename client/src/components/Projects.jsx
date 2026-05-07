@@ -3,7 +3,7 @@ import { FaGithub } from "react-icons/fa";
 // Sample images ..
 import img1 from "../assets/event.png";
 import img2 from "../assets/AQI.svg";
-import img3 from "../assets/Blog.svg";
+import img3 from "../assets/blog.svg";
 import img4 from "../assets/fraud.svg";
 
 const projects = [
