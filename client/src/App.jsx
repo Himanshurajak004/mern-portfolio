@@ -3,7 +3,7 @@ import Hero from "./components/Hero"
 import Projects from "./components/Projects";
 import Footer from "./components/Footer";
 import Skills from "./components/Skills";
-import Exper from "./components/exper";
+import Exper from "./components/Exper";
 import Contact from "./components/Contact";
 function App() {
   return (
