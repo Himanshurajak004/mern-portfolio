@@ -32,10 +32,10 @@ const experiences = [
 
 const Exper = () => {
   return (
-    <div id="experience" className="bg-[#f5f5f5] px-6 py-24">
+    <div id="experience" className="bg-[#f5f5f5] px-4 md:px-6 py-16 md:py-24">
 
       {/* Top Heading */}
-      <h2 className="text-3xl md:text-4xl font-medium text-gray-400 text-center mb-12">
+      <h2 className="text-2xl md:text-4xl font-medium text-gray-400 text-center mb-10 md:mb-12 leading-snug">
         Professional{" "}
         <span className="italic text-gray-500">experience</span>
       </h2>
@@ -48,30 +48,30 @@ const Exper = () => {
       {/* Main Box */}
       <div
         className="max-w-6xl mx-auto bg-white border border-gray-200
-        rounded-[35px] p-10 md:p-14 shadow-sm"
+        rounded-[24px] md:rounded-[35px] p-6 md:p-14 shadow-sm"
       >
 
         {/* Main Heading */}
-        <h1 className="text-4xl md:text-5xl font-semibold tracking-tight text-gray-700 mb-5">
+        <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-gray-700 mb-5">
           Work Timeline
         </h1>
 
         <div className="border-t border-gray-200 mb-16"></div>
 
         {/* Experience Cards */}
-        <div className="space-y-24">
+        <div className="space-y-16 md:space-y-24">
 
           {experiences.map((exp, index) => (
             <div
               key={index}
-              className="grid md:grid-cols-3 gap-16 items-start"
+              className="grid md:grid-cols-3 gap-10 md:gap-16 items-start"
             >
 
               {/* LEFT */}
               <div className="text-left">
 
                 {/* Fixed Logo Area */}
-                <div className="h-[110px] flex items-center mb-8">
+                <div className="h-[80px] md:h-[110px] flex items-center mb-6 md:mb-8">
                   <img
                     src={exp.logo}
                     alt={exp.company}
@@ -80,12 +80,12 @@ const Exper = () => {
                 </div>
 
                 {/* Company */}
-                <h2 className="text-[30px] leading-[30px] font-semibold text-gray-800 mb-6">
+                <h2 className="text-[24px] md:text-[30px] leading-[28px] md:leading-[30px] font-semibold text-gray-800 mb-4 md:mb-6">
                   {exp.company}
                 </h2>
 
                 {/* Duration */}
-                <p className="text-gray-500 text-[18px]">
+                <p className="text-gray-500 text-[15px] md:text-[18px]">
                   {exp.duration}
                 </p>
 
@@ -99,7 +99,7 @@ const Exper = () => {
                     Position
                   </p>
 
-                  <p className="text-gray-900 text-[20px] font-medium leading-[30px]">
+                  <p className="text-gray-900 text-[17px] md:text-[20px] font-medium leading-[28px] md:leading-[30px]">
                     {exp.role}
                   </p>
                 </div>
@@ -129,7 +129,7 @@ const Exper = () => {
               {/* RIGHT */}
               <div className="space-y-3 text-left pt-2">
 
-                <p className="text-gray-600 leading-[34px] text-[14px]">
+                <p className="text-gray-600 leading-[28px] md:leading-[34px] text-[14px]">
                   {exp.description1}
                 </p>
 

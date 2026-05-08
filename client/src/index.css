@@ -23,11 +23,11 @@
 }
 
 .animate-marquee {
-  animation: marquee 17s linear infinite;
+  animation: marquee 11s linear infinite;
 }
 
 .animate-marquee-reverse {
-  animation: marquee-reverse 28s linear infinite;
+  animation: marquee-reverse 11s linear infinite;
 }
 
 html {

@@ -66,23 +66,23 @@ const Contact = () => {
   };
 
   return (
-    <div id="contact" className="bg-[#f5f5f5] px-6 py-24">
+    <div id="contact" className="bg-[#f5f5f5] px-4 md:px-6 py-16 md:py-24">
 
       {/* Heading */}
-      <h2 className="text-3xl md:text-4xl font-medium text-gray-400 text-center mb-12">
+      <h2 className="text-2xl md:text-4xl font-medium text-gray-400 text-center mb-10 md:mb-12 leading-snug">
         Let’s{" "}
         <span className="italic text-gray-500">connect</span>
       </h2>
 
       {/* Border */}
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-2 md:px-6">
         <div className="border-t border-gray-400 mb-16"></div>
       </div>
 
       {/* Main Contact Box */}
       <div
         className="max-w-6xl mx-auto relative overflow-hidden
-        rounded-[35px] border border-gray-200 bg-white shadow-sm"
+        rounded-[24px] md:rounded-[35px] border border-gray-200 bg-white shadow-sm"
       >
 
         {/* Background Image */}
@@ -95,30 +95,30 @@ const Contact = () => {
           }}
         ></div>
 
-        <div className="relative grid md:grid-cols-2 gap-14 p-12 md:p-16">
+        <div className="relative grid md:grid-cols-2 gap-10 md:gap-14 p-6 md:p-16">
 
           {/* LEFT */}
           <div className="z-10">
 
-            <h1 className="text-5xl font-semibold text-gray-900 mb-8">
+            <h1 className="text-3xl md:text-5xl font-semibold text-gray-900 mb-6 md:mb-8">
               Get In Touch
             </h1>
 
-            <p className="text-gray-500 leading-8 text-[16px] mb-14 max-w-lg">
+            <p className="text-gray-500 leading-7 md:leading-8 text-[15px] md:text-[16px] mb-10 md:mb-14 max-w-lg">
               I’m always open to discussing new opportunities,
               collaborations, freelance projects, or innovative ideas.
               Feel free to connect with me anytime.
             </p>
 
             {/* Contact Info */}
-            <div className="space-y-7 mt-24">
+            <div className="space-y-5 md:space-y-7 mt-14 md:mt-24">
 
               <div className="flex items-center gap-5 text-white">
                 <div className="bg-white/20 backdrop-blur-md p-4 rounded-full">
                   <FaEnvelope size={18} />
                 </div>
 
-                <p className="text-lg font-medium">
+                <p className="text-sm md:text-lg font-medium break-all">
                   rajakhimanshu.006@gmail.com
                 </p>
               </div>
@@ -149,20 +149,20 @@ const Contact = () => {
 
           {/* RIGHT FORM */}
           <div
-            className="relative z-20 bg-white rounded-[28px]
-            shadow-xl border border-gray-100 p-8 md:-mb-20
-            max-w-[460px] w-full ml-auto"
+            className="relative z-20 bg-white rounded-[24px] md:rounded-[28px]
+            shadow-xl border border-gray-100 p-5 md:p-8 md:-mb-20
+            max-w-full md:max-w-[460px] w-full ml-auto"
           >
 
             {/* Top Accent */}
             <div className="w-28 h-1 bg-green-400 rounded-full mb-8"></div>
 
-            <h2 className="text-4xl font-semibold text-gray-900 mb-10">
+            <h2 className="text-2xl md:text-4xl font-semibold text-gray-900 mb-7 md:mb-10">
               Message
             </h2>
 
             <form
-              className="space-y-6"
+              className="space-y-4 md:space-y-6"
               onSubmit={handleSubmit}
             >
 
@@ -175,7 +175,7 @@ const Contact = () => {
                 placeholder="Your name"
                 required
                 className="w-full border border-gray-200 rounded-xl
-                px-5 py-3 outline-none text-gray-700 text-lg
+                px-5 py-3 outline-none text-gray-700 text-sm md:text-lg
                 placeholder:text-gray-400
                 focus:border-gray-400 transition"
               />
@@ -189,7 +189,7 @@ const Contact = () => {
                 placeholder="Email address"
                 required
                 className="w-full border border-gray-200 rounded-xl
-                px-5 py-3 outline-none text-gray-700 text-lg
+                px-5 py-3 outline-none text-gray-700 text-sm md:text-lg
                 placeholder:text-gray-400
                 focus:border-gray-400 transition"
               />
@@ -203,7 +203,7 @@ const Contact = () => {
                 placeholder="Type Message"
                 required
                 className="w-full border border-gray-200 rounded-xl
-                px-5 py-3 outline-none resize-none text-gray-700 text-lg
+                px-5 py-3 outline-none resize-none text-gray-700 text-sm md:text-lg
                 placeholder:text-gray-400
                 focus:border-gray-400 transition"
               ></textarea>
@@ -213,8 +213,8 @@ const Contact = () => {
                 type="submit"
                 disabled={loading}
                 className="w-full bg-green-400 hover:bg-green-500
-                transition text-white font-semibold py-4 rounded-full
-                text-lg"
+                transition text-white font-semibold py-3 md:py-4 rounded-full
+                text-sm md:text-lg"
               >
                 {loading ? "Sending..." : "Send Message"}
               </button>
